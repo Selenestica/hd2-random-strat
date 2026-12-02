@@ -1129,6 +1129,18 @@ const STRATAGEMS = [
     tier: "a",
     index: 93,
   },
+  {
+    displayName: "Apex",
+    type: "Stratagem",
+    category: "Supply",
+    tags: ["Weapons", "at"],
+    warbondCode: "warbond28",
+    internalName: "amw20apex",
+    imageURL: "amw20apex.webp",
+    antitank: true,
+    tier: "s",
+    index: 92,
+  },
 ];
 
 // s: 11

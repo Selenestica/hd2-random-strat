@@ -311,6 +311,19 @@ const SECONDARIES = [
     index: 25,
     tier: "b",
   },
+
+  // {
+  //   displayName: "Crysknife",
+  //   type: "Equipment",
+  //   category: "secondary",
+  //   tags: ["melee", "ap3"],
+  //   warbondCode: "warbond30",
+  //   internalName: "cqc63crysknife",
+  //   imageURL: "cqc63crysknife.webp",
+  //   antitank: false,
+  //   index: 26,
+  //   tier: "c",
+  // },
 ];
 
 // s: 2

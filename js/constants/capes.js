@@ -1045,4 +1045,27 @@ const CAPES = [
     tier: "b",
     index: 94,
   },
+
+  // {
+  //   displayName: "Herald of Death",
+  //   type: "Equipment",
+  //   category: "cape",
+  //   tags: [],
+  //   warbondCode: "warbond30",
+  //   internalName: "heraldofdeath",
+  //   imageURL: "heraldofdeath.webp",
+  //   tier: "b",
+  //   index: 95,
+  // },
+  // {
+  //   displayName: "Conquerer's Mantle",
+  //   type: "Equipment",
+  //   category: "cape",
+  //   tags: [],
+  //   warbondCode: "warbond30",
+  //   internalName: "conquerorsmantle",
+  //   imageURL: "conquerorsmantle.webp",
+  //   tier: "b",
+  //   index: 96,
+  // },
 ];

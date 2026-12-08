@@ -687,14 +687,27 @@ const PRIMARIES = [
     displayName: "Las-22 Shear",
     type: "Equipment",
     category: "primary",
-    tags: ["EnergyWeapon", "ap2", "laser"],
+    tags: ["EnergyWeapon", "ap2", "ap5", "laser"],
     warbondCode: "warbond29",
     internalName: "las22shear",
     imageURL: "las22shear.webp",
-    antitank: false,
+    antitank: true,
     tier: "b",
     index: 57,
   },
+
+  // {
+  //   displayName: "CE-96 Lasgun",
+  //   type: "Equipment",
+  //   category: "primary",
+  //   tags: ["EnergyWeapon", "ap3", "laser"],
+  //   warbondCode: "warbond30",
+  //   internalName: "ce96lasgun",
+  //   imageURL: "ce96lasgun.webp",
+  //   antitank: false,
+  //   tier: "b",
+  //   index: 58,
+  // },
 ];
 
 // s: 7

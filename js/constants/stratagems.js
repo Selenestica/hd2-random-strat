@@ -1141,6 +1141,31 @@ const STRATAGEMS = [
     tier: "s",
     index: 94,
   },
+
+  // {
+  //   displayName: "Shield Piercer",
+  //   type: "Stratagem",
+  //   category: "Supply",
+  //   tags: ["Weapons", "at"],
+  //   warbondCode: "warbond30",
+  //   internalName: "di2shieldpiercer",
+  //   imageURL: "di2shieldpiercer.webp",
+  //   antitank: true,
+  //   tier: "a",
+  //   index: 95,
+  // },
+  // {
+  //   displayName: "Stone Burner",
+  //   type: "Stratagem",
+  //   category: "Supply",
+  //   tags: ["Weapons", "at"],
+  //   warbondCode: "warbond30",
+  //   internalName: "bom30stoneburner",
+  //   imageURL: "bom30stoneburner.webp",
+  //   antitank: true,
+  //   tier: "a",
+  //   index: 96,
+  // },
 ];
 
 // s: 11

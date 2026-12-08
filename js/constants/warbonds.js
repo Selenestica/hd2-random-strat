@@ -259,4 +259,14 @@ const WARBONDS = [
     imageURL: "scopeOfAuthorityWB.webp",
     tier: "b",
   },
+  {
+    displayName: "Helldrivers",
+    type: "Warbond",
+    category: "",
+    tags: [],
+    warbondCode: "warbond29",
+    internalName: "helldriversWB",
+    imageURL: "helldriversWB.webp",
+    tier: "c",
+  },
 ];

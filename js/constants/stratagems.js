@@ -208,7 +208,7 @@ const STRATAGEMS = [
     displayName: "Solo Silo",
     type: "Stratagem",
     category: "Supply",
-    tags: ["Weapons", "expendable", "at"],
+    tags: ["belt", "expendable", "at"],
     warbondCode: "warbond20",
     internalName: "ms11solosilo",
     imageURL: "ms11solosilo.webp",
@@ -316,7 +316,7 @@ const STRATAGEMS = [
     displayName: "C4 Pack",
     type: "Stratagem",
     category: "Supply",
-    tags: ["Weapons", "Backpacks", "explosive", "at"],
+    tags: ["belt", "Backpacks", "explosive", "at"],
     warbondCode: "warbond22",
     internalName: "bmdc4pack",
     imageURL: "bmdc4pack.webp",
@@ -1139,7 +1139,7 @@ const STRATAGEMS = [
     imageURL: "amw20apex.webp",
     antitank: true,
     tier: "s",
-    index: 92,
+    index: 94,
   },
 ];
 

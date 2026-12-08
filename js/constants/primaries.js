@@ -683,6 +683,18 @@ const PRIMARIES = [
     tier: "b",
     index: 56,
   },
+  {
+    displayName: "Las-22 Shear",
+    type: "Equipment",
+    category: "primary",
+    tags: ["EnergyWeapon", "ap2", "laser"],
+    warbondCode: "warbond29",
+    internalName: "las22shear",
+    imageURL: "las22shear.webp",
+    antitank: false,
+    tier: "b",
+    index: 57,
+  },
 ];
 
 // s: 7

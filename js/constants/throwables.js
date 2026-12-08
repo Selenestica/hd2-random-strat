@@ -279,13 +279,26 @@ const THROWABLES = [
     displayName: "G-11 Caltrops",
     type: "Equipment",
     category: "throwable",
-    tags: ["stun"],
+    tags: ["stun", "ap3"],
     warbondCode: "warbond28",
     internalName: "g11caltrops",
     imageURL: "g11caltrops.webp",
     antitank: false,
     index: 23,
     tier: "c",
+  },
+
+  {
+    displayName: "BE-3 Hive",
+    type: "Equipment",
+    category: "throwable",
+    tags: ["ap4"],
+    warbondCode: "warbond29",
+    internalName: "be3hive",
+    imageURL: "be3hive.webp",
+    antitank: false,
+    index: 24,
+    tier: "b",
   },
 ];
 

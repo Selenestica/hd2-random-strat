@@ -269,4 +269,14 @@ const WARBONDS = [
     imageURL: "helldriversWB.webp",
     tier: "c",
   },
+  {
+    displayName: "Dune",
+    type: "Warbond",
+    category: "",
+    tags: [],
+    warbondCode: "warbond30",
+    internalName: "duneWB",
+    imageURL: "duneWB.webp",
+    tier: "b",
+  },
 ];

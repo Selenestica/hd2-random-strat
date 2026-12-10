@@ -340,6 +340,8 @@ const applySpecialRules = () => {
     "bfm220ironclad",
     "bfm16tanker",
     "ss500paleprosecutor",
+    "kdm73dragoon",
+    "kdm763pacesetter",
   ];
   if (largeHelmets.includes(currentHelmet)) {
     helmetImg.style.width = "82%";
@@ -352,11 +354,16 @@ const applySpecialRules = () => {
     helmetCard.style.clipPath = "inset(1px 25px 12px 0px)";
   }
 
+  const helldriversHelmets = [
+    "kdm500outrider",
+    "kdm73dragoon",
+    "kdm763pacesetter",
+  ];
   const ironcladHelmets = ["bfm77reformer", "bfm220ironclad", "bfm16tanker"];
   if (
-    currentHelmet === "kdm500outrider" ||
     currentHelmet === "ixvoidwalker" ||
-    ironcladHelmets.includes(currentHelmet)
+    ironcladHelmets.includes(currentHelmet) ||
+    helldriversHelmets.includes(currentHelmet)
   ) {
     helmetCard.style.clipPath = "inset(1px 25px 6px 2px)";
     helmetContainer.style.top = "23.5px";

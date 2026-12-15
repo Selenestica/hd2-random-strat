@@ -29,6 +29,7 @@ const masterWarbondCodes = [
   "warbond27",
   "warbond28",
   "warbond29",
+  "warbond30",
 ];
 
 let warbondCodes = [
@@ -62,4 +63,5 @@ let warbondCodes = [
   "warbond27",
   "warbond28",
   "warbond29",
+  "warbond30",
 ];

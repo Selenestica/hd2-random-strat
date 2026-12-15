@@ -695,19 +695,18 @@ const PRIMARIES = [
     tier: "b",
     index: 57,
   },
-
-  // {
-  //   displayName: "CE-96 Lasgun",
-  //   type: "Equipment",
-  //   category: "primary",
-  //   tags: ["EnergyWeapon", "ap3", "laser"],
-  //   warbondCode: "warbond30",
-  //   internalName: "ce96lasgun",
-  //   imageURL: "ce96lasgun.webp",
-  //   antitank: false,
-  //   tier: "b",
-  //   index: 58,
-  // },
+  {
+    displayName: "CE-96 Lasgun",
+    type: "Equipment",
+    category: "primary",
+    tags: ["EnergyWeapon", "ap3", "laser"],
+    warbondCode: "warbond30",
+    internalName: "ce96lasgun",
+    imageURL: "ce96lasgun.webp",
+    antitank: false,
+    tier: "b",
+    index: 58,
+  },
 ];
 
 // s: 7

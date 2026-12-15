@@ -32,6 +32,7 @@ const warbondsList = [
   "Ironclad Democracy", //warbond27
   "Scope of Authority", //warbond28
   "Helldrivers", //warbond29
+  "Dune", //warbond30
 ];
 
 const genWarbondCheckboxes = () => {

@@ -923,9 +923,10 @@ const restoreDraft = () => {
 };
 
 const beginNewDraft = () => {
+  const message = "Start a new draft? The current party draft will be cleared.";
   if (
     draftState &&
-    !window.confirm("Start a new draft? The current party draft will be cleared.")
+    !window.confirm(window.hd2Translate?.(message) ?? message)
   ) {
     return;
   }
